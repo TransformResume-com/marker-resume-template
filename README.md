@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in entrepreneurship, start-ups and venture building. A bold one-line mission opens the page, ventures and live projects come before internships, and education sits in a compact two-up grid. Ink black text, a bright magenta marker on dates and bullets, and a lively grotesk for headings. Hide the photo and the header closes up on its own. Easy for applicant tracking systems and clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in entrepreneurship, start-ups and venture building.
+
+## Keywords
+
+Marker resume template, Marker resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
